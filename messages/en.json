@@ -1,0 +1,112 @@
+{
+  "common": {
+    "search": "Search",
+    "login": "Log In",
+    "register": "Register",
+    "seeAll": "See All",
+    "comingSoon": "Coming soon"
+  },
+  "homepage": {
+    "newUserCoupons": "8% New User Coupons",
+    "newUserCouponsDesc": "Valid for First Transaction on Traveloka App",
+    "whyBook": "Why book with Traveloka?",
+    "downloads": "Downloads",
+    "reviews": "Reviews",
+    "downloadApp": "Download Traveloka App",
+    "rediscover": "Rediscover yourself in Asia and beyond",
+    "stayCozy": "Stay cozy in these most-loved destinations",
+    "accommodations": "accommodations",
+    "todaysDeals": "Today's Deals",
+    "todaysDealsDesc": "Don't miss out on these limited-time offers",
+    "noDeals": "No deals found",
+    "tryDifferent": "Try selecting a different category",
+    "save": "Save",
+    "perNight": "/ night",
+    "betterDealsInApp": "Better deals in app",
+    "newUserBenefit": "New user benefit: Up to",
+    "off": "off",
+    "scanToDownload": "Scan to download"
+  },
+  "navbar": {
+    "deals": "Deals",
+    "support": "Support",
+    "partnership": "Partnership",
+    "forCorporates": "For Corporates",
+    "bookings": "Bookings"
+  },
+  "tabs": {
+    "hotels": "Hotels",
+    "flights": "Flights",
+    "trains": "Trains", 
+    "whoosh": "Whoosh",
+    "busTravel": "Bus & Travel",
+    "airportTransfer": "Airport Transfer",
+    "carRental": "Car Rental",
+    "thingsToDo": "Things to Do",
+    "more": "More"
+  },
+  "hero": {
+    "title": "The top choice to explore the world",
+    "subtitle": "The best prices for flights, hotels, trains, trips, attractions, and more."
+  },
+  "flights": {
+    "oneWay": "One-way",
+    "roundTrip": "Round-trip",
+    "multiCity": "Multi-city",
+    "from": "From",
+    "to": "To",
+    "departure": "Departure",
+    "return": "Return",
+    "passengers": "Passengers",
+    "class": "Class",
+    "adult": "Adult",
+    "adults": "Adults",
+    "child": "Child",
+    "children": "Children",
+    "infant": "Infant",
+    "infants": "Infants",
+    "economy": "Economy",
+    "business": "Business",
+    "firstClass": "First Class",
+    "searchFlights": "Search Flights"
+  },
+  "trains": {
+    "jrPass": "JR Pass",
+    "regionalJRPasses": "Regional JR Passes",
+    "nationwideJRPasses": "Nationwide JR Passes",
+    "otherTrainOptions": "Other Train Options",
+    "popularJRPasses": "Popular JR Passes",
+    "findRegional": "Find a JR Pass based on your destination region!",
+    "getJRPass": "Get your JR Pass easily to travel across Japan",
+    "bookTravel": "Easily book travel passes and transport cards",
+    "findPopular": "Find the JR Pass that meets your travel needs!",
+    "pickup": "Pick-Up",
+    "delivery": "Delivery",
+    "allOptions": "All Options"
+  },
+  "hotels": {
+    "destination": "City, destination, or hotel name",
+    "checkIn": "Check-in",
+    "checkOut": "Check-out",
+    "guests": "Guests",
+    "rooms": "Rooms",
+    "searchHotels": "Search Hotels"
+  },
+  "currency": {
+    "selectCurrency": "Select currency",
+    "idr": "Indonesian Rupiah",
+    "usd": "US Dollar"
+  },
+  "language": {
+    "selectLanguage": "Select language",
+    "id": "Bahasa Indonesia",
+    "en": "English"
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Page not found",
+    "description1": "Oops! The page you were trying to access is currently not available.",
+    "description2": "Now, don't be sad! There are many exciting things to explore on Traveloka!",
+    "backToHome": "Back to Home"
+  }
+}

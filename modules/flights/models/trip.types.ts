@@ -1,0 +1,1 @@
+export type TripType = "ONEWAY" | "ROUNDTRIP" | "MULTICITY" | "DOMESTIC" | "INTERNATIONAL";

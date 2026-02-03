@@ -1,0 +1,243 @@
+export interface InternationalFlightDeal {
+  id: string;
+  origin: string;
+  destination: string;
+  destinationCountry: string;
+  dateRange: string;
+  originalPrice: number;
+  price: number;
+  imageUrl: string;
+  airline: string;
+  airlineLogo?: string;
+  tripType: "ROUND-TRIP";
+}
+
+export const DESTINATION_COUNTRIES = [
+  "Singapore",
+  "Malaysia",
+  "Thailand",
+  "Japan",
+  "South Korea",
+  "Hong Kong",
+  "China",
+  "Australia",
+  "Saudi Arabia",
+  "Europe",
+] as const;
+
+export type DestinationCountry = (typeof DESTINATION_COUNTRIES)[number];
+
+export const INTERNATIONAL_FLIGHT_DEALS: Record<DestinationCountry, InternationalFlightDeal[]> = {
+  Singapore: [
+    {
+      id: "sg-1",
+      origin: "Jakarta",
+      destination: "Singapore",
+      destinationCountry: "Singapore",
+      dateRange: "2 - 4 Feb 2026",
+      originalPrice: 1603075,
+      price: 1545500,
+      imageUrl: "https://ik.imagekit.io/tvlk/image/imageResource/2023/05/15/1684123456803-singapore-mbs.jpg?tr=q-75,w-320",
+      airline: "AirAsia Indonesia",
+      tripType: "ROUND-TRIP",
+    },
+    {
+      id: "sg-2",
+      origin: "Jakarta",
+      destination: "Singapore",
+      destinationCountry: "Singapore",
+      dateRange: "13 - 15 Jan 2026",
+      originalPrice: 1627665,
+      price: 1616400,
+      imageUrl: "https://ik.imagekit.io/tvlk/image/imageResource/2023/05/15/1684123456804-singapore-mbs.jpg?tr=q-75,w-320",
+      airline: "Scoot",
+      tripType: "ROUND-TRIP",
+    },
+    {
+      id: "sg-3",
+      origin: "Jakarta",
+      destination: "Singapore",
+      destinationCountry: "Singapore",
+      dateRange: "19 - 21 Jan 2026",
+      originalPrice: 1787500,
+      price: 1780600,
+      imageUrl: "https://ik.imagekit.io/tvlk/image/imageResource/2023/05/15/1684123456805-singapore-mbs.jpg?tr=q-75,w-320",
+      airline: "TransNusa",
+      tripType: "ROUND-TRIP",
+    },
+    {
+      id: "sg-4",
+      origin: "Jakarta",
+      destination: "Singapore",
+      destinationCountry: "Singapore",
+      dateRange: "27 Feb - 2 Mar 2026",
+      originalPrice: 1806700,
+      price: 1806700,
+      imageUrl: "https://ik.imagekit.io/tvlk/image/imageResource/2023/05/15/1684123456806-singapore-mbs.jpg?tr=q-75,w-320",
+      airline: "Citilink",
+      tripType: "ROUND-TRIP",
+    },
+  ],
+  Malaysia: [
+    {
+      id: "my-1",
+      origin: "Jakarta",
+      destination: "Kuala Lumpur",
+      destinationCountry: "Malaysia",
+      dateRange: "5 - 8 Feb 2026",
+      originalPrice: 1450000,
+      price: 1320000,
+      imageUrl: "https://ik.imagekit.io/tvlk/image/imageResource/2023/05/15/1684123456807-kl-towers.jpg?tr=q-75,w-320",
+      airline: "AirAsia",
+      tripType: "ROUND-TRIP",
+    },
+    {
+      id: "my-2",
+      origin: "Jakarta",
+      destination: "Kuala Lumpur",
+      destinationCountry: "Malaysia",
+      dateRange: "10 - 13 Feb 2026",
+      originalPrice: 1580000,
+      price: 1450000,
+      imageUrl: "https://ik.imagekit.io/tvlk/image/imageResource/2023/05/15/1684123456808-kl-towers.jpg?tr=q-75,w-320",
+      airline: "Malaysia Airlines",
+      tripType: "ROUND-TRIP",
+    },
+  ],
+  Thailand: [
+    {
+      id: "th-1",
+      origin: "Jakarta",
+      destination: "Bangkok",
+      destinationCountry: "Thailand",
+      dateRange: "8 - 11 Feb 2026",
+      originalPrice: 2100000,
+      price: 1890000,
+      imageUrl: "https://ik.imagekit.io/tvlk/image/imageResource/2023/05/15/1684123456809-bangkok.jpg?tr=q-75,w-320",
+      airline: "Thai Lion Air",
+      tripType: "ROUND-TRIP",
+    },
+    {
+      id: "th-2",
+      origin: "Jakarta",
+      destination: "Bangkok",
+      destinationCountry: "Thailand",
+      dateRange: "15 - 18 Feb 2026",
+      originalPrice: 2250000,
+      price: 2050000,
+      imageUrl: "https://ik.imagekit.io/tvlk/image/imageResource/2023/05/15/1684123456810-bangkok.jpg?tr=q-75,w-320",
+      airline: "Thai Airways",
+      tripType: "ROUND-TRIP",
+    },
+  ],
+  Japan: [
+    {
+      id: "jp-1",
+      origin: "Jakarta",
+      destination: "Tokyo",
+      destinationCountry: "Japan",
+      dateRange: "20 - 27 Feb 2026",
+      originalPrice: 8500000,
+      price: 7650000,
+      imageUrl: "https://ik.imagekit.io/tvlk/image/imageResource/2023/05/15/1684123456811-tokyo.jpg?tr=q-75,w-320",
+      airline: "Japan Airlines",
+      tripType: "ROUND-TRIP",
+    },
+    {
+      id: "jp-2",
+      origin: "Jakarta",
+      destination: "Osaka",
+      destinationCountry: "Japan",
+      dateRange: "1 - 8 Mar 2026",
+      originalPrice: 7800000,
+      price: 7200000,
+      imageUrl: "https://ik.imagekit.io/tvlk/image/imageResource/2023/05/15/1684123456812-osaka.jpg?tr=q-75,w-320",
+      airline: "ANA",
+      tripType: "ROUND-TRIP",
+    },
+  ],
+  "South Korea": [
+    {
+      id: "kr-1",
+      origin: "Jakarta",
+      destination: "Seoul",
+      destinationCountry: "South Korea",
+      dateRange: "12 - 17 Feb 2026",
+      originalPrice: 6200000,
+      price: 5580000,
+      imageUrl: "https://ik.imagekit.io/tvlk/image/imageResource/2023/05/15/1684123456813-seoul.jpg?tr=q-75,w-320",
+      airline: "Korean Air",
+      tripType: "ROUND-TRIP",
+    },
+  ],
+  "Hong Kong": [
+    {
+      id: "hk-1",
+      origin: "Jakarta",
+      destination: "Hong Kong",
+      destinationCountry: "Hong Kong",
+      dateRange: "25 Feb - 1 Mar 2026",
+      originalPrice: 4500000,
+      price: 4050000,
+      imageUrl: "https://ik.imagekit.io/tvlk/image/imageResource/2023/05/15/1684123456814-hongkong.jpg?tr=q-75,w-320",
+      airline: "Cathay Pacific",
+      tripType: "ROUND-TRIP",
+    },
+  ],
+  China: [
+    {
+      id: "cn-1",
+      origin: "Jakarta",
+      destination: "Shanghai",
+      destinationCountry: "China",
+      dateRange: "5 - 10 Mar 2026",
+      originalPrice: 5800000,
+      price: 5220000,
+      imageUrl: "https://ik.imagekit.io/tvlk/image/imageResource/2023/05/15/1684123456815-shanghai.jpg?tr=q-75,w-320",
+      airline: "China Eastern",
+      tripType: "ROUND-TRIP",
+    },
+  ],
+  Australia: [
+    {
+      id: "au-1",
+      origin: "Jakarta",
+      destination: "Sydney",
+      destinationCountry: "Australia",
+      dateRange: "15 - 22 Mar 2026",
+      originalPrice: 9500000,
+      price: 8550000,
+      imageUrl: "https://ik.imagekit.io/tvlk/image/imageResource/2023/05/15/1684123456816-sydney.jpg?tr=q-75,w-320",
+      airline: "Qantas",
+      tripType: "ROUND-TRIP",
+    },
+  ],
+  "Saudi Arabia": [
+    {
+      id: "sa-1",
+      origin: "Jakarta",
+      destination: "Jeddah",
+      destinationCountry: "Saudi Arabia",
+      dateRange: "1 - 15 Mar 2026",
+      originalPrice: 12000000,
+      price: 10800000,
+      imageUrl: "https://ik.imagekit.io/tvlk/image/imageResource/2023/05/15/1684123456817-jeddah.jpg?tr=q-75,w-320",
+      airline: "Saudia",
+      tripType: "ROUND-TRIP",
+    },
+  ],
+  Europe: [
+    {
+      id: "eu-1",
+      origin: "Jakarta",
+      destination: "Amsterdam",
+      destinationCountry: "Europe",
+      dateRange: "10 - 20 Mar 2026",
+      originalPrice: 15000000,
+      price: 13500000,
+      imageUrl: "https://ik.imagekit.io/tvlk/image/imageResource/2023/05/15/1684123456818-amsterdam.jpg?tr=q-75,w-320",
+      airline: "KLM",
+      tripType: "ROUND-TRIP",
+    },
+  ],
+};

@@ -1,0 +1,5 @@
+import { FlightsSearchPage } from "@/modules/flights/components/FlightSearchPage";
+
+export default function Page() {
+  return <FlightsSearchPage />;
+}

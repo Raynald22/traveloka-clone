@@ -1,0 +1,112 @@
+{
+  "common": {
+    "search": "Cari",
+    "login": "Masuk",
+    "register": "Daftar",
+    "seeAll": "Lihat Semua",
+    "comingSoon": "Segera hadir"
+  },
+  "homepage": {
+    "newUserCoupons": "Kupon Pengguna Baru 8%",
+    "newUserCouponsDesc": "Berlaku untuk Transaksi Pertama di Aplikasi Traveloka",
+    "whyBook": "Kenapa pesan di Traveloka?",
+    "downloads": "Unduhan",
+    "reviews": "Ulasan",
+    "downloadApp": "Unduh Aplikasi Traveloka",
+    "rediscover": "Temukan kembali diri Anda di Asia dan sekitarnya",
+    "stayCozy": "Menginap nyaman di destinasi favorit",
+    "accommodations": "akomodasi",
+    "todaysDeals": "Promo Hari Ini",
+    "todaysDealsDesc": "Jangan lewatkan penawaran terbatas ini",
+    "noDeals": "Tidak ada promo",
+    "tryDifferent": "Coba pilih kategori lain",
+    "save": "Hemat",
+    "perNight": "/ malam",
+    "betterDealsInApp": "Penawaran lebih baik di aplikasi",
+    "newUserBenefit": "Benefit pengguna baru: Hingga",
+    "off": "diskon",
+    "scanToDownload": "Pindai untuk mengunduh"
+  },
+  "navbar": {
+    "deals": "Promo",
+    "support": "Bantuan",
+    "partnership": "Jadi Mitra",
+    "forCorporates": "Untuk Korporat",
+    "bookings": "Pesanan"
+  },
+  "tabs": {
+    "hotels": "Hotel",
+    "flights": "Tiket Pesawat",
+    "trains": "Tiket Kereta Api",
+    "whoosh": "Whoosh",
+    "busTravel": "Tiket Bus & Travel",
+    "airportTransfer": "Antar Jemput Bandara",
+    "carRental": "Rental Mobil",
+    "thingsToDo": "Atraksi dan Aktivitas",
+    "more": "Lainnya"
+  },
+  "hero": {
+    "title": "Pilihan utama untuk menjelajahi dunia",
+    "subtitle": "Harga terbaik untuk penerbangan, hotel, kereta, perjalanan, atraksi, dan lainnya."
+  },
+  "flights": {
+    "oneWay": "Sekali Jalan",
+    "roundTrip": "Pulang Pergi",
+    "multiCity": "Multi-kota",
+    "from": "Dari",
+    "to": "Ke",
+    "departure": "Keberangkatan",
+    "return": "Kepulangan",
+    "passengers": "Penumpang",
+    "class": "Kelas",
+    "adult": "Dewasa",
+    "adults": "Dewasa",
+    "child": "Anak",
+    "children": "Anak",
+    "infant": "Bayi",
+    "infants": "Bayi",
+    "economy": "Ekonomi",
+    "business": "Bisnis",
+    "firstClass": "Kelas Satu",
+    "searchFlights": "Cari Penerbangan"
+  },
+  "trains": {
+    "jrPass": "JR Pass",
+    "regionalJRPasses": "JR Pass Regional",
+    "nationwideJRPasses": "JR Pass Seluruh Jepang",
+    "otherTrainOptions": "Opsi Kereta Lainnya",
+    "popularJRPasses": "JR Pass Populer",
+    "findRegional": "Temukan JR Pass berdasarkan wilayah tujuan Anda!",
+    "getJRPass": "Dapatkan JR Pass dengan mudah untuk bepergian ke seluruh Jepang",
+    "bookTravel": "Pesan tiket perjalanan dan kartu transportasi dengan mudah",
+    "findPopular": "Temukan JR Pass yang sesuai dengan kebutuhan perjalanan Anda!",
+    "pickup": "Ambil Sendiri",
+    "delivery": "Pengiriman",
+    "allOptions": "Semua Opsi"
+  },
+  "hotels": {
+    "destination": "Kota, destinasi, atau nama hotel",
+    "checkIn": "Check-in",
+    "checkOut": "Check-out",
+    "guests": "Tamu",
+    "rooms": "Kamar",
+    "searchHotels": "Cari Hotel"
+  },
+  "currency": {
+    "selectCurrency": "Pilih mata uang",
+    "idr": "Rupiah Indonesia",
+    "usd": "Dolar AS"
+  },
+  "language": {
+    "selectLanguage": "Pilih bahasa",
+    "id": "Bahasa Indonesia",
+    "en": "English"
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Halaman tidak ditemukan",
+    "description1": "Ups! Halaman yang Anda coba akses saat ini tidak tersedia.",
+    "description2": "Jangan sedih! Ada banyak hal menarik untuk dijelajahi di Traveloka!",
+    "backToHome": "Kembali ke Beranda"
+  }
+}
